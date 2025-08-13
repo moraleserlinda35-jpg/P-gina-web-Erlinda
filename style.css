@@ -1,0 +1,115 @@
+/* --- Estilos Generales --- */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #ffaacaaa;
+    color: #432;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* --- Barra de Navegación --- */
+nav {
+    background-color: #2c3e50;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+nav a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1.1em;
+    margin: 0 20px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+/* --- Contenido Principal --- */
+body > h1, body > h2, body > h3, body > p, body > h1 + h2 {
+    padding-left: 5%;
+    padding-right: 5%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* --- Títulos --- */
+h1 {
+    color: #e74c3c; /* Color rojo para H1 */
+    text-align: center; /* Centrado de H1 */
+    font-size: 2.8em;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #34495e;
+    font-size: 2em;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+/* Estilo para el subrayado dentro de los H2 */
+h2 u {
+    text-decoration: none; 
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 5px;
+}
+
+
+h3 {
+    color: #3498db;
+    font-size: 1.6em;
+    margin-top: 30px;
+}
+
+h3 u strong {
+    text-decoration: none;
+}
+
+
+/* --- Párrafos --- */
+p {
+    text-align: justify; /* Párrafos justificados */
+    line-height: 1.8; /* Espaciado de línea aumentado */
+    margin-bottom: 1.5rem; /* Espacio entre párrafos */
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* --- Estilos para elementos específicos --- */
+strong {
+    color: #2c3e50;
+}
+
+/* Estilo para Misión, Visión y Objetivos */
+em mark {
+    background-color: #3498db;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-style: normal;
+    font-weight: bold;
+}
+
+/* Estilo para el texto tachado en medio.html */
+del {
+    color: #c0392b;
+    font-weight: bold;
+    text-decoration: line-through;
+    display: block; /* Para que ocupe su propia línea */
+    text-align: center;
+    font-size: 1.5em;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
